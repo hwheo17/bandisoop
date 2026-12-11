@@ -1,14 +1,14 @@
 {
  "community": "반디숲 [BANDISOOP]",
- "updated_at": "2026-12-12 01:37",
+ "updated_at": "2026-12-12 02:42",
  "period": "최근 3개월",
- "member_count": 18,
+ "member_count": 19,
  "tier_counts": {
   "🌲 숲 지킴이": 1,
   "🌙 달빛반디": 1,
   "✨ 별빛반디": 2,
   "🔥 불빛반디": 1,
-  "💡 형광반디": 12,
+  "💡 형광반디": 13,
   "🟢 야광반디": 1
  },
  "tier_rules": [
@@ -33,9 +33,9 @@
   {
    "name": "효모링_01",
    "tier": "🌲 숲 지킴이",
-   "points_3m": 2106,
-   "voice_min_3m": 4949,
-   "ow_min_3m": 2359,
+   "points_3m": 2107,
+   "voice_min_3m": 4952,
+   "ow_min_3m": 2362,
    "chats_3m": 185,
    "photos_3m": 70,
    "meets": 0,
@@ -44,9 +44,9 @@
   {
    "name": "밥초밥",
    "tier": "🌙 달빛반디",
-   "points_3m": 1875,
-   "voice_min_3m": 4744,
-   "ow_min_3m": 2757,
+   "points_3m": 1877,
+   "voice_min_3m": 4747,
+   "ow_min_3m": 2760,
    "chats_3m": 2,
    "photos_3m": 0,
    "meets": 4,
@@ -77,9 +77,9 @@
   {
    "name": "레몬츄릅츄릅",
    "tier": "🔥 불빛반디",
-   "points_3m": 483,
-   "voice_min_3m": 563,
-   "ow_min_3m": 563,
+   "points_3m": 485,
+   "voice_min_3m": 566,
+   "ow_min_3m": 566,
    "chats_3m": 2,
    "photos_3m": 0,
    "meets": 8,
@@ -110,9 +110,9 @@
   {
    "name": "조아",
    "tier": "💡 형광반디",
-   "points_3m": 109,
-   "voice_min_3m": 218,
-   "ow_min_3m": 218,
+   "points_3m": 110,
+   "voice_min_3m": 221,
+   "ow_min_3m": 221,
    "chats_3m": 0,
    "photos_3m": 0,
    "meets": 5,
@@ -174,18 +174,18 @@
    "rank": 13
   },
   {
-   "name": "이혜숙",
+   "name": "떤띠",
    "tier": "💡 형광반디",
-   "points_3m": 0,
+   "points_3m": 3,
    "voice_min_3m": 0,
    "ow_min_3m": 0,
-   "chats_3m": 0,
+   "chats_3m": 3,
    "photos_3m": 0,
-   "meets": 1,
+   "meets": 0,
    "rank": 14
   },
   {
-   "name": "이혜숙_01",
+   "name": "이혜숙",
    "tier": "💡 형광반디",
    "points_3m": 0,
    "voice_min_3m": 0,
@@ -196,7 +196,7 @@
    "rank": 15
   },
   {
-   "name": "송범준",
+   "name": "이혜숙_01",
    "tier": "💡 형광반디",
    "points_3m": 0,
    "voice_min_3m": 0,
@@ -207,6 +207,17 @@
    "rank": 16
   },
   {
+   "name": "송범준",
+   "tier": "💡 형광반디",
+   "points_3m": 0,
+   "voice_min_3m": 0,
+   "ow_min_3m": 0,
+   "chats_3m": 0,
+   "photos_3m": 0,
+   "meets": 1,
+   "rank": 17
+  },
+  {
    "name": "신희찬",
    "tier": "💡 형광반디",
    "points_3m": 0,
@@ -215,7 +226,7 @@
    "chats_3m": 0,
    "photos_3m": 0,
    "meets": 2,
-   "rank": 17
+   "rank": 18
   },
   {
    "name": "송범준",
@@ -226,7 +237,7 @@
    "chats_3m": 0,
    "photos_3m": 0,
    "meets": 1,
-   "rank": 18
+   "rank": 19
   }
  ]
 }
