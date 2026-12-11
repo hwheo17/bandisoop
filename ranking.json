@@ -1,6 +1,6 @@
 {
  "community": "반디숲 [BANDISOOP]",
- "updated_at": "2026-12-11 22:37",
+ "updated_at": "2026-12-11 23:37",
  "period": "최근 3개월",
  "member_count": 18,
  "tier_counts": {
@@ -33,9 +33,9 @@
   {
    "name": "효모링_01",
    "tier": "🌲 숲 지킴이",
-   "points_3m": 2019,
-   "voice_min_3m": 4778,
-   "ow_min_3m": 2188,
+   "points_3m": 2045,
+   "voice_min_3m": 4829,
+   "ow_min_3m": 2239,
    "chats_3m": 184,
    "photos_3m": 70,
    "meets": 0,
@@ -44,9 +44,9 @@
   {
    "name": "밥초밥",
    "tier": "🌙 달빛반디",
-   "points_3m": 1785,
-   "voice_min_3m": 4563,
-   "ow_min_3m": 2576,
+   "points_3m": 1815,
+   "voice_min_3m": 4624,
+   "ow_min_3m": 2637,
    "chats_3m": 2,
    "photos_3m": 0,
    "meets": 4,
@@ -55,9 +55,9 @@
   {
    "name": "도박킹",
    "tier": "✨ 별빛반디",
-   "points_3m": 893,
-   "voice_min_3m": 1553,
-   "ow_min_3m": 1275,
+   "points_3m": 924,
+   "voice_min_3m": 1614,
+   "ow_min_3m": 1336,
    "chats_3m": 1,
    "photos_3m": 0,
    "meets": 4,
@@ -66,9 +66,9 @@
   {
    "name": "쿄물랭이",
    "tier": "✨ 별빛반디",
-   "points_3m": 844,
-   "voice_min_3m": 1638,
-   "ow_min_3m": 1386,
+   "points_3m": 871,
+   "voice_min_3m": 1692,
+   "ow_min_3m": 1440,
    "chats_3m": 1,
    "photos_3m": 0,
    "meets": 2,
@@ -77,9 +77,9 @@
   {
    "name": "레몬츄릅츄릅",
    "tier": "🔥 불빛반디",
-   "points_3m": 393,
-   "voice_min_3m": 382,
-   "ow_min_3m": 382,
+   "points_3m": 423,
+   "voice_min_3m": 443,
+   "ow_min_3m": 443,
    "chats_3m": 2,
    "photos_3m": 0,
    "meets": 8,
@@ -130,6 +130,17 @@
    "rank": 9
   },
   {
+   "name": "조아",
+   "tier": "💡 형광반디",
+   "points_3m": 49,
+   "voice_min_3m": 98,
+   "ow_min_3m": 98,
+   "chats_3m": 0,
+   "photos_3m": 0,
+   "meets": 5,
+   "rank": 10
+  },
+  {
    "name": "다도무",
    "tier": "💡 형광반디",
    "points_3m": 32,
@@ -138,7 +149,7 @@
    "chats_3m": 3,
    "photos_3m": 1,
    "meets": 0,
-   "rank": 10
+   "rank": 11
   },
   {
    "name": "피자",
@@ -149,7 +160,7 @@
    "chats_3m": 2,
    "photos_3m": 0,
    "meets": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "name": "이규헌",
@@ -160,17 +171,6 @@
    "chats_3m": 1,
    "photos_3m": 0,
    "meets": 0,
-   "rank": 12
-  },
-  {
-   "name": "조아",
-   "tier": "💡 형광반디",
-   "points_3m": 18,
-   "voice_min_3m": 37,
-   "ow_min_3m": 37,
-   "chats_3m": 0,
-   "photos_3m": 0,
-   "meets": 5,
    "rank": 13
   },
   {
