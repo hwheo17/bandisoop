@@ -1,14 +1,14 @@
 {
  "community": "반디숲 [BANDISOOP]",
- "updated_at": "2026-12-23 22:43",
+ "updated_at": "2026-12-23 23:13",
  "period": "최근 3개월",
  "member_count": 20,
  "tier_counts": {
   "🌲 숲 지킴이": 1,
   "🌙 달빛반디": 1,
   "✨ 별빛반디": 3,
-  "💡 형광반디": 13,
-  "🟢 야광반디": 2
+  "🟢 야광반디": 2,
+  "💡 형광반디": 13
  },
  "tier_rules": [
   {
@@ -32,9 +32,9 @@
   {
    "name": "효모링_01",
    "tier": "🌲 숲 지킴이",
-   "points_3m": 2408,
-   "voice_min_3m": 5619,
-   "ow_min_3m": 2914,
+   "points_3m": 2423,
+   "voice_min_3m": 5648,
+   "ow_min_3m": 2943,
    "chats_3m": 187,
    "photos_3m": 70,
    "meets": 0,
@@ -43,9 +43,9 @@
   {
    "name": "밥초밥",
    "tier": "🌙 달빛반디",
-   "points_3m": 2244,
-   "voice_min_3m": 5545,
-   "ow_min_3m": 3454,
+   "points_3m": 2259,
+   "voice_min_3m": 5574,
+   "ow_min_3m": 3483,
    "chats_3m": 2,
    "photos_3m": 0,
    "meets": 4,
@@ -76,13 +76,24 @@
   {
    "name": "레몬츄릅츄릅",
    "tier": "✨ 별빛반디",
-   "points_3m": 551,
-   "voice_min_3m": 699,
-   "ow_min_3m": 699,
+   "points_3m": 566,
+   "voice_min_3m": 728,
+   "ow_min_3m": 728,
    "chats_3m": 2,
    "photos_3m": 0,
    "meets": 8,
    "rank": 5
+  },
+  {
+   "name": "조아",
+   "tier": "🟢 야광반디",
+   "points_3m": 209,
+   "voice_min_3m": 419,
+   "ow_min_3m": 419,
+   "chats_3m": 0,
+   "photos_3m": 0,
+   "meets": 5,
+   "rank": 6
   },
   {
    "name": "딱꾸리",
@@ -93,17 +104,6 @@
    "chats_3m": 0,
    "photos_3m": 0,
    "meets": 8,
-   "rank": 6
-  },
-  {
-   "name": "조아",
-   "tier": "🟢 야광반디",
-   "points_3m": 195,
-   "voice_min_3m": 390,
-   "ow_min_3m": 390,
-   "chats_3m": 0,
-   "photos_3m": 0,
-   "meets": 5,
    "rank": 7
   },
   {
