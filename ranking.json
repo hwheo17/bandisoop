@@ -1,6 +1,6 @@
 {
  "community": "반디숲 [BANDISOOP]",
- "updated_at": "2026-12-24 22:43",
+ "updated_at": "2026-12-24 23:43",
  "period": "최근 3개월",
  "member_count": 20,
  "tier_counts": {
@@ -32,9 +32,9 @@
   {
    "name": "효모링_01",
    "tier": "🌲 숲 지킴이",
-   "points_3m": 2443,
-   "voice_min_3m": 5689,
-   "ow_min_3m": 2984,
+   "points_3m": 2473,
+   "voice_min_3m": 5749,
+   "ow_min_3m": 3044,
    "chats_3m": 187,
    "photos_3m": 70,
    "meets": 0,
@@ -43,9 +43,9 @@
   {
    "name": "밥초밥",
    "tier": "🌙 달빛반디",
-   "points_3m": 2279,
-   "voice_min_3m": 5614,
-   "ow_min_3m": 3523,
+   "points_3m": 2309,
+   "voice_min_3m": 5674,
+   "ow_min_3m": 3583,
    "chats_3m": 2,
    "photos_3m": 0,
    "meets": 4,
@@ -65,9 +65,9 @@
   {
    "name": "쿄물랭이",
    "tier": "✨ 별빛반디",
-   "points_3m": 990,
-   "voice_min_3m": 1930,
-   "ow_min_3m": 1678,
+   "points_3m": 1020,
+   "voice_min_3m": 1990,
+   "ow_min_3m": 1738,
    "chats_3m": 1,
    "photos_3m": 0,
    "meets": 2,
